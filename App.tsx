@@ -1,11 +1,11 @@
 
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { PredictionData, HistoryItem, ApiStatus } from './types';
-import { fetchWingoData } from './services/apiService';
-import { analyzeWingoPatterns } from './services/geminiService';
-import PredictorCard from './components/PredictorCard';
-import Timer from './components/Timer';
-import HistoryTable from './components/HistoryTable';
+import { fetchWingoData } from './apiService';
+import { analyzeWingoPatterns } from './geminiService';
+import PredictorCard from './PredictorCard';
+import Timer from './Timer';
+import HistoryTable from './HistoryTable';
 
 const App: React.FC = () => {
   const [currentPrediction, setCurrentPrediction] = useState<PredictionData | null>(null);
